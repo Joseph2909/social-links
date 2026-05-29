@@ -1,67 +1,68 @@
-p {
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
   font-family: 'Inter', sans-serif;
+  background-color: hsl(0, 0%, 8%);
+  min-height: 100vh;
 }
 
 .background {
-  background-color: hsl(0, 0%, 8%);
   display: flex;
   justify-content: center;
   align-items: center;
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  bottom: 0;
+  min-height: 100vh;
+  padding: 24px;
 }
-
 
 .container {
   background-color: hsl(0, 0%, 12%);
-  width:330px;
-  height: 550px;
+  width: min(100%, 360px);
+  max-width: 360px;
   border-radius: 20px;
   display: flex;
   flex-direction: column;
   align-items: center;
+  padding: 32px 24px 24px;
+  gap: 12px;
 }
 
-
-.picture{
-  width: 80px;
-  height: 80px;
+.picture {
+  width: clamp(64px, 16vw, 80px);
+  height: clamp(64px, 16vw, 80px);
   border-radius: 50%;
-  margin-top: 35px;
+  margin-top: 10px;
   margin-bottom: 10px;
 }
 
-.name-text{
+.name-text {
   color: hsl(0, 0%, 100%);
-  font-size: 22px;
-  margin-top: 10px;
+  font-size: clamp(20px, 4vw, 22px);
+  margin: 10px 0 0;
   font-weight: 500;
-  margin-bottom: 0px;
 }
 
-.location-text{
+.location-text {
   color: hsl(75, 94%, 57%);
   font-size: 12px;
   margin-top: 10px;
   font-weight: 700;
 }
 
-.bio-text{
+.bio-text {
   color: hsl(0, 0%, 73%);
   font-size: 12px;
-  margin-top: 13px;
+  margin: 13px 0 20px;
   font-weight: 400;
-  margin-bottom: 20px;
- 
+  text-align: center;
 }
 
-.github-button, 
+.github-button,
 .frontend-button,
 .linkedin-button,
-.twitter-button, 
+.twitter-button,
 .instagram-button {
   background-color: hsl(0, 0%, 20%);
   color: hsl(0, 0%, 100%);
@@ -69,58 +70,28 @@ p {
   font-size: 12px;
   font-weight: 700;
   border-radius: 6px;
-  margin-bottom: 14px;
+  margin-bottom: 0px;
   transition: background-color 0.3s ease, color 0.3s ease;
-
+  width: 100%;
+  padding: 12px 0;
 }
 
-.github-button {
-padding: 12px 110px;
-
-}
-
-.github-button:hover {
-  background-color: hsl(75, 94%, 57%);
-  color: hsl(0, 0%, 8%);
-  cursor: pointer;
-}
-
-
-.frontend-button {
-padding: 12px 82px;
-
-}
-
-.frontend-button:hover {
-  background-color: hsl(75, 94%, 57%);
-  color: hsl(0, 0%, 8%);
-  cursor: pointer;
-}
-
-.linkedin-button {
-  padding: 12px 105px;
-
-}
-.linkedin-button:hover {
-  background-color: hsl(75, 94%, 57%);
-  color: hsl(0, 0%, 8%);
-  cursor: pointer;
-}
-
-.twitter-button {
-  padding: 12px 111px;
-}
-.twitter-button:hover {
-  background-color: hsl(75, 94%, 57%);
-  color: hsl(0, 0%, 8%);
-  cursor: pointer;
-}
-
-.instagram-button {
-  padding: 12px 101px;
-}
+.github-button:hover,
+.frontend-button:hover,
+.linkedin-button:hover,
+.twitter-button:hover,
 .instagram-button:hover {
   background-color: hsl(75, 94%, 57%);
   color: hsl(0, 0%, 8%);
   cursor: pointer;
+}
+
+@media (max-width: 360px) {
+  .container {
+    padding: 24px 16px 20px;
+  }
+
+  .bio-text {
+    font-size: 11px;
+  }
 }
