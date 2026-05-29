@@ -1,0 +1,126 @@
+p {
+  font-family: 'Inter', sans-serif;
+}
+
+.background {
+  background-color: hsl(0, 0%, 8%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+}
+
+
+.container {
+  background-color: hsl(0, 0%, 12%);
+  width:330px;
+  height: 550px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+.picture{
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin-top: 35px;
+  margin-bottom: 10px;
+}
+
+.name-text{
+  color: hsl(0, 0%, 100%);
+  font-size: 22px;
+  margin-top: 10px;
+  font-weight: 500;
+  margin-bottom: 0px;
+}
+
+.location-text{
+  color: hsl(75, 94%, 57%);
+  font-size: 12px;
+  margin-top: 10px;
+  font-weight: 700;
+}
+
+.bio-text{
+  color: hsl(0, 0%, 73%);
+  font-size: 12px;
+  margin-top: 13px;
+  font-weight: 400;
+  margin-bottom: 20px;
+ 
+}
+
+.github-button, 
+.frontend-button,
+.linkedin-button,
+.twitter-button, 
+.instagram-button {
+  background-color: hsl(0, 0%, 20%);
+  color: hsl(0, 0%, 100%);
+  border: none;
+  font-size: 12px;
+  font-weight: 700;
+  border-radius: 6px;
+  margin-bottom: 14px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+
+}
+
+.github-button {
+padding: 12px 110px;
+
+}
+
+.github-button:hover {
+  background-color: hsl(75, 94%, 57%);
+  color: hsl(0, 0%, 8%);
+  cursor: pointer;
+}
+
+
+.frontend-button {
+padding: 12px 82px;
+
+}
+
+.frontend-button:hover {
+  background-color: hsl(75, 94%, 57%);
+  color: hsl(0, 0%, 8%);
+  cursor: pointer;
+}
+
+.linkedin-button {
+  padding: 12px 105px;
+
+}
+.linkedin-button:hover {
+  background-color: hsl(75, 94%, 57%);
+  color: hsl(0, 0%, 8%);
+  cursor: pointer;
+}
+
+.twitter-button {
+  padding: 12px 111px;
+}
+.twitter-button:hover {
+  background-color: hsl(75, 94%, 57%);
+  color: hsl(0, 0%, 8%);
+  cursor: pointer;
+}
+
+.instagram-button {
+  padding: 12px 101px;
+}
+.instagram-button:hover {
+  background-color: hsl(75, 94%, 57%);
+  color: hsl(0, 0%, 8%);
+  cursor: pointer;
+}
